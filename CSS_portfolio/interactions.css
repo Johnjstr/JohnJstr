@@ -57,14 +57,14 @@ html { scroll-padding-top: var(--space-md); }
 }
 
 /* Interactive surfaces share a soft highlight at the pointer and a short press animation. */
-.hero__actions .btn, .contact__card, .contact-form button, .site-nav__cta a,
+.hero__actions .btn, .contact__card, .contact-form button,
 .project-card:has(a) {
     position: relative;
     isolation: isolate;
     overflow: hidden;
 }
 .hero__actions .btn::before, .contact__card::before, .contact-form button::before,
-.site-nav__cta a::before, .project-card:has(a)::before {
+.project-card:has(a)::before {
     content: "";
     position: absolute;
     inset: 0;
@@ -201,7 +201,7 @@ html { scroll-padding-top: var(--space-md); }
     .project-card:hover a.btn::after { translate: 3px 0; }
     .project-card:hover a.btn[target="_blank"]::after { translate: 3px -3px; }
     .hero__actions .btn:hover::before, .contact__card:hover::before,
-    .contact-form button:enabled:hover::before, .site-nav__cta a:hover::before,
+    .contact-form button:enabled:hover::before,
     .project-card:has(a):hover::before { opacity: 1; }
 }
 
@@ -244,5 +244,5 @@ html { scroll-padding-top: var(--space-md); }
     }
     .ui-icon { transform: none !important; }
     .hero__actions .btn::before, .contact__card::before, .contact-form button::before,
-    .site-nav__cta a::before, .project-card:has(a)::before { display: none; }
+    .project-card:has(a)::before { display: none; }
 }
