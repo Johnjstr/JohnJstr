@@ -59,29 +59,6 @@
     gap: var(--space-sm);
 }
 
-.hero__actions .btn-primary {
-    background: var(--gold);
-    border-color: var(--gold);
-    color: var(--bg-deep);
-}
-
-.hero__actions .btn-primary:hover {
-    background: var(--yellow);
-    border-color: var(--yellow);
-    color: var(--bg-deep);
-}
-
-.hero__actions .btn-secondary {
-    color: var(--text-on-dark);
-    border-color: rgba(248, 255, 251, 0.45);
-}
-
-.hero__actions .btn-secondary:hover {
-    background: rgba(248, 255, 251, 0.08);
-    color: var(--cyan);
-    border-color: var(--cyan);
-}
-
 @media (max-width: 640px) {
     .hero {
         min-height: auto;

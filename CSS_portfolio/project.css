@@ -16,13 +16,8 @@
     overflow: hidden;
     border: 1px solid rgba(103, 232, 249, 0.16);
     box-shadow: var(--shadow-card);
-    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
-}
-
-.project-card:hover {
-    transform: translateY(-4px);
-    border-color: rgba(255, 126, 182, 0.4);
-    box-shadow: 0 18px 48px rgba(7, 11, 22, 0.55);
+    position: relative;
+    transition: translate 200ms, scale 100ms, border-color 180ms, box-shadow 180ms;
 }
 
 .project-card__media {
