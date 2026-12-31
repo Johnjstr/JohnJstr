@@ -1,6 +1,6 @@
 # John Jester
 
-**Cloud Infrastructure & Automation Engineer**
+**Cloud Architect & Software Engineer**
 
 My background spans enterprise IT operations, cloud infrastructure, and application development. Today, much of my work revolves around Azure, Microsoft 365, and hybrid identity environments.
 

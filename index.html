@@ -16,30 +16,30 @@
 <body>
     <a class="skip-link" href="#about">Skip to content</a>
     <header class="site-nav">
-        <div class="container site-nav__inner">
+        <nav class="container site-nav__inner" aria-label="Main">
             <a class="site-nav__brand" href="#landing-section">John Jester</a>
             <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Toggle navigation">
-                &#9776;
+                <span class="menu-icon" aria-hidden="true"></span>
             </button>
-            <ul class="site-nav__links" id="site-nav-menu">
+            <ul class="site-nav__links" id="site-nav-menu" aria-label="Sections">
                 <li><a href="#about">About</a></li>
                 <li class="site-nav__cta"><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#contact-us">Contact</a></li>
             </ul>
-        </div>
+        </nav>
     </header>
 
     <section id="landing-section" class="hero">
         <div class="hero__content">
-            <p class="hero__eyebrow">Cloud Infrastructure &amp; Automation Engineer</p>
+            <p class="hero__eyebrow">Cloud Architect &amp; Software Engineer</p>
             <h1 class="hero__title">John <span>Jester</span></h1>
             <p class="hero__lead">
                 I design hybrid cloud environments, automate IT operations, and build applications that connect people, processes, and infrastructure.
             </p>
             <div class="hero__actions">
-                <a href="#projects" class="btn btn-primary">View Projects</a>
-                <a href="#contact-us" class="btn btn-secondary">Get in Touch</a>
+                <a href="#projects" class="btn btn-primary">View Projects<svg class="ui-icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+                <a href="#contact-us" class="btn btn-secondary">Get in Touch<svg class="ui-icon letter" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm-1 2 9 6 9-6"/></svg></a>
             </div>
         </div>
     </section>
@@ -51,17 +51,15 @@
             </div>
             <div class="about__content reveal reveal-delay-1">
                 <p class="about__text">
-                    My work spans Azure, Microsoft 365, and on-premises infrastructure. Some of the tools I build
-                    today solve problems I first saw on the service desk, like requests that stalled because
-                    nobody knew who needed to approve them.
-                </p>
-                <p class="about__focus">
-                    For <strong>employee onboarding</strong>, I built a Power Apps form that collects the details IT needs.
-                    Power Automate looks up the supervisor in Microsoft Entra ID and sends them the request for
-                    approval. I added a fallback for cases where the directory has no supervisor on file.
+                    I'm John Jester, a Cloud Infrastructure and Automation Engineer with a background in enterprise IT operations and software development.
                 </p>
                 <p class="about__text">
-                    I also build web applications and experiment with interactive 3D graphics in the browser.
+                    Some of the tools I build today are the ones I wish I'd had during my years on the service desk.
+                    That experience shaped my interest in automation and continues to influence how I approach infrastructure and application development.
+                </p>
+                <p class="about__text">
+                    My professional work primarily revolves around Microsoft Azure, hybrid identity, and enterprise automation.
+                    Outside of work, I enjoy exploring the more creative side of development through web design, interactive applications, and 3D graphics.
                 </p>
             </div>
         </div>
@@ -163,46 +161,107 @@
             <div class="section-intro reveal">
                 <h2>Skills</h2>
             </div>
+            <ul class="skills__badges" aria-label="Platforms, tools, and languages">
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/azure.svg" alt="" width="26" height="26">
+                    <span>Azure</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/azure-arc.svg" alt="" width="26" height="26">
+                    <span>Azure Arc</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/entra-id.svg" alt="" width="26" height="26">
+                    <span>Microsoft Entra ID</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/microsoft-365.svg" alt="" width="26" height="26">
+                    <span>Microsoft 365</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/intune.svg" alt="" width="26" height="26">
+                    <span>Intune</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/powershell.svg" alt="" width="26" height="26">
+                    <span>PowerShell</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/bicep.svg" alt="" width="26" height="26">
+                    <span>Bicep</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/power-apps.svg" alt="" width="26" height="26">
+                    <span>Power Apps</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/power-automate.svg" alt="" width="26" height="26">
+                    <span>Power Automate</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/sharepoint.svg" alt="" width="26" height="26">
+                    <span>SharePoint</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/python.svg" alt="" width="26" height="26">
+                    <span>Python</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/nodejs.svg" alt="" width="26" height="26">
+                    <span>Node.js</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/html5.svg" alt="" width="26" height="26">
+                    <span>HTML</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/javascript.svg" alt="" width="26" height="26">
+                    <span>JavaScript</span>
+                </li>
+                <li class="skills__badge">
+                    <img src="CSS_portfolio/badges/css3.svg" alt="" width="26" height="26">
+                    <span>CSS</span>
+                </li>
+            </ul>
             <div class="skills__groups">
                 <div class="skills__group reveal reveal-delay-1">
                     <h3 class="skills__group-title">Cloud Infrastructure &amp; Networking</h3>
                     <p class="skills__summary">I deploy Azure resources and connect on-premises networks to Azure over site-to-site VPNs.</p>
                     <ul class="skills__tags">
-                        <li class="skills__tag">Azure</li>
-                        <li class="skills__tag">Azure Arc</li>
+                        <li class="skills__tag">Windows Server</li>
                         <li class="skills__tag">Virtual networks</li>
                         <li class="skills__tag">Site-to-site VPNs</li>
+                        <li class="skills__tag">VLANs</li>
                     </ul>
                 </div>
                 <div class="skills__group reveal reveal-delay-2">
                     <h3 class="skills__group-title">Hybrid Identity &amp; Governance</h3>
                     <p class="skills__summary">I manage hybrid identities and automate account provisioning across Microsoft 365 and other applications.</p>
                     <ul class="skills__tags">
-                        <li class="skills__tag">Microsoft Entra ID</li>
                         <li class="skills__tag">Active Directory</li>
-                        <li class="skills__tag">Microsoft 365</li>
                         <li class="skills__tag">SCIM</li>
+                        <li class="skills__tag">Group management</li>
+                        <li class="skills__tag">Access approvals</li>
                     </ul>
                 </div>
                 <div class="skills__group reveal reveal-delay-3">
                     <h3 class="skills__group-title">Automation &amp; Infrastructure as Code</h3>
                     <p class="skills__summary">I use Bicep to make Azure deployments repeatable and PowerShell to automate routine IT tasks.</p>
                     <ul class="skills__tags">
-                        <li class="skills__tag">PowerShell</li>
-                        <li class="skills__tag">Bicep</li>
                         <li class="skills__tag">Azure Automation</li>
-                        <li class="skills__tag">Power Automate</li>
+                        <li class="skills__tag">Runbooks</li>
+                        <li class="skills__tag">Hybrid Runbook Workers</li>
                     </ul>
                 </div>
                 <div class="skills__group reveal reveal-delay-3">
                     <h3 class="skills__group-title">Application Development</h3>
                     <p class="skills__summary">I build web apps and internal tools that route onboarding and purchasing requests to the right approvers.</p>
                     <ul class="skills__tags">
-                        <li class="skills__tag">Power Apps</li>
-                        <li class="skills__tag">SharePoint</li>
-                        <li class="skills__tag">JavaScript</li>
+                        <li class="skills__tag">Canvas apps</li>
+                        <li class="skills__tag">Power Fx</li>
                         <li class="skills__tag">REST APIs</li>
-                        <li class="skills__tag">Node.js</li>
+                        <li class="skills__tag">PostgreSQL</li>
+                        <li class="skills__tag">MongoDB</li>
                     </ul>
                 </div>
             </div>
@@ -218,12 +277,16 @@
 
             <div class="contact__cards reveal reveal-delay-1">
                 <a class="contact__card" href="https://drive.google.com/file/d/1_WzuMqN4Y57DXdPzn9CxMFJQL2Cc3zpf/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                    <svg class="ui-icon card-symbol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8l-5-5Zm0 0v5h5M9 12h6M9 16h4"/></svg>
                     <span class="contact__card-label">Résumé</span>
                     <span class="contact__card-link">View PDF</span>
+                    <svg class="ui-icon outbound" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
                 </a>
                 <a class="contact__card" href="https://github.com/Johnjstr" target="_blank" rel="noopener noreferrer">
+                    <svg class="ui-icon card-symbol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-4 16"/></svg>
                     <span class="contact__card-label">GitHub</span>
                     <span class="contact__card-link">@Johnjstr</span>
+                    <svg class="ui-icon outbound" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
                 </a>
             </div>
 
@@ -243,7 +306,7 @@
                         <textarea id="message" name="message" placeholder="Your message" required></textarea>
                     </div>
                     <div class="contact-form__actions">
-                        <button class="btn btn-primary" type="submit">Send Message</button>
+                        <button class="btn btn-primary" type="submit"><span aria-live="polite">Send Message</span><svg class="ui-icon plane" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10l8 3 3 8 7-18ZM11 13 21 3"/></svg></button>
                     </div>
                 </form>
             </div>
@@ -252,6 +315,7 @@
 
     <footer class="site-footer">
         <div class="container">
+            <a class="back-top" href="#landing-section">Back to top<svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
             <p>&copy; <span id="year"></span> John Jester. Built with HTML, CSS, and JavaScript.</p>
         </div>
     </footer>

@@ -1,5 +1,5 @@
 .skip-link {
-    position: absolute;
+    position: fixed;
     top: -100%;
     left: var(--space-sm);
     z-index: 200;
@@ -14,23 +14,7 @@
     top: var(--space-sm);
 }
 
-:focus-visible {
-    outline: 3px solid var(--cyan);
-    outline-offset: 2px;
-}
-
-.btn:focus-visible,
-.site-nav__links a:focus-visible,
-.contact__card:focus-visible {
-    outline: 3px solid var(--cyan);
-    outline-offset: 2px;
-}
-
 @media (max-width: 640px) {
-    html {
-        scroll-padding-top: var(--space-md);
-    }
-
     body {
         background-attachment: scroll;
     }
@@ -69,13 +53,5 @@
 
     .hero__actions .btn {
         width: 100%;
-    }
-}
-
-@media (max-width: 768px) {
-    .site-nav__links a {
-        min-height: 2.75rem;
-        display: flex;
-        align-items: center;
     }
 }
