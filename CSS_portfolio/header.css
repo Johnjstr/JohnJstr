@@ -18,6 +18,9 @@
 
 .hero__eyebrow {
     display: inline-block;
+    max-width: 100%;
+    text-align: center;
+    text-wrap: balance;
     margin-bottom: var(--space-sm);
     padding: 0.35rem 0.75rem;
     border-radius: 999px;
@@ -45,6 +48,7 @@
 .hero__lead {
     font-size: clamp(1.125rem, 2.5vw, 1.375rem);
     max-width: 36rem;
+    text-wrap: pretty;
     color: rgba(248, 255, 251, 0.9);
     margin-bottom: var(--space-lg);
 }

@@ -18,6 +18,7 @@
 
 .about__focus {
     display: inline-block;
+    margin-bottom: var(--space-md);
     padding: var(--space-sm) var(--space-md);
     border-radius: var(--radius-md);
     background: rgba(255, 126, 182, 0.1);

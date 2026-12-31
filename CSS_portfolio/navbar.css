@@ -1,5 +1,6 @@
 .site-nav {
     position: sticky;
+    padding-inline: var(--space-md);
     top: 0;
     z-index: 100;
     height: var(--nav-height);

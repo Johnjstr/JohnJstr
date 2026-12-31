@@ -27,6 +27,10 @@
 }
 
 @media (max-width: 640px) {
+    html {
+        scroll-padding-top: var(--space-md);
+    }
+
     body {
         background-attachment: scroll;
     }
