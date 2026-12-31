@@ -2,10 +2,12 @@
 
 **Cloud Infrastructure & Automation Engineer**
 
-I work with Azure, Microsoft 365, and on-premises Active Directory. I use PowerShell to manage user accounts and Power Automate to route IT requests for approval.
+My background spans enterprise IT operations, cloud infrastructure, and application development. Today, much of my work revolves around Azure, Microsoft 365, and hybrid identity environments.
 
-One example is employee onboarding. I built a Power Apps form that collects the details IT needs. Power Automate looks up the supervisor in Microsoft Entra ID and routes the request for approval. I included a fallback for requests where the directory has no supervisor on file.
+Having spent several years on the service desk, I developed an appreciation for how much time goes into repetitive administrative tasks. That experience is what initially drew me to automation and eventually led me to building applications of my own.
 
-I also build web applications and explore 3D graphics in the browser.
+These days, I work with PowerShell, Bicep, and the Microsoft Power Platform to deploy infrastructure, manage identities, and develop internal business applications.
 
-[Visit my portfolio](https://johnjstr.github.io/JohnJstr/) · [Browse web projects](https://johnjstr.github.io/JohnJstr/#projects) · [Get in touch](https://johnjstr.github.io/JohnJstr/#contact-us)
+Outside of my professional work, I enjoy exploring web development, interactive design, and 3D graphics. [Void Cathedral](https://github.com/Johnjstr/void-cathedral) is one of my more recent experiments with Three.js and WebGL.
+
+[Portfolio](https://johnjstr.github.io/JohnJstr/) · [Projects](https://johnjstr.github.io/JohnJstr/#projects) · [Contact](https://johnjstr.github.io/JohnJstr/#contact-us)
