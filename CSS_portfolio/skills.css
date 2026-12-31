@@ -1,4 +1,5 @@
 .skills {
+    --skill-accent: var(--cyan);
     background: rgba(15, 21, 40, 0.72);
 }
 
@@ -130,31 +131,46 @@
     border-radius: 999px;
     font-size: 0.8125rem;
     font-weight: 600;
-    color: var(--text-muted);
-    background: rgba(184, 166, 255, 0.14);
-    border: 1px solid rgba(184, 166, 255, 0.32);
+    color: var(--tag-text, #c9f7ff);
+    background: color-mix(in srgb, var(--skill-accent) 12%, transparent);
+    border: 1px solid color-mix(in srgb, var(--skill-accent) 35%, transparent);
 }
 
-.skills__group:nth-child(1) .skills__tag {
-    background: rgba(103, 232, 249, 0.12);
-    border-color: rgba(103, 232, 249, 0.35);
-    color: #c9f7ff;
+.skills__group:nth-child(2) {
+    --skill-accent: var(--lightGreen);
+    --tag-text: #c9f5ec;
 }
 
-.skills__group:nth-child(2) .skills__tag {
-    background: rgba(125, 211, 199, 0.12);
-    border-color: rgba(125, 211, 199, 0.35);
-    color: #c9f5ec;
+.skills__group:nth-child(3) {
+    --skill-accent: var(--gold);
+    --tag-text: #ffd0e4;
 }
 
-.skills__group:nth-child(3) .skills__tag {
-    background: rgba(255, 126, 182, 0.12);
-    border-color: rgba(255, 126, 182, 0.35);
-    color: #ffd0e4;
+.skills__group:nth-child(4) {
+    --skill-accent: var(--purpleHaze);
+    --tag-text: #ddd0ff;
 }
 
-.skills__group:nth-child(4) .skills__tag {
-    background: rgba(184, 166, 255, 0.14);
-    border-color: rgba(184, 166, 255, 0.35);
-    color: #ddd0ff;
+@media (hover: hover) and (pointer: fine) {
+    .skills__badge, .skills__group, .skills__tag {
+        transition: border-color 160ms, background-color 160ms, box-shadow 180ms,
+                    color 160ms, scale 180ms ease-out;
+    }
+
+    .skills__badge img { transition: scale 180ms ease-out; }
+    .skills__badge:hover img { scale: 1.12; }
+
+    .skills__badge:hover, .skills__tag:hover {
+        scale: 1.025;
+        color: var(--text-primary);
+        border-color: var(--skill-accent);
+        background-color: color-mix(in srgb, var(--skill-accent) 23%, var(--bg-deep));
+        box-shadow: 0 0 16px color-mix(in srgb, var(--skill-accent) 20%, transparent);
+    }
+
+    .skills__group:hover {
+        border-color: color-mix(in srgb, var(--skill-accent) 70%, transparent);
+        background-color: color-mix(in srgb, var(--skill-accent) 6%, #0f1528);
+        box-shadow: 0 8px 24px #070b1659, 0 0 24px color-mix(in srgb, var(--skill-accent) 14%, transparent);
+    }
 }

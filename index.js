@@ -56,7 +56,7 @@ projectLinks.forEach(link => {
 });
 
 const surfaces = document.querySelectorAll(
-    '.hero__actions a, .site-nav__cta a, .contact__card, .contact-form button, .project-card a.btn'
+    '.hero__actions a, .contact__card, .contact-form button, .project-card a.btn'
 );
 surfaces.forEach(control => {
     const surface = control.closest('.project-card') || control;
